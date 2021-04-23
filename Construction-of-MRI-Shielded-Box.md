@@ -1,0 +1,52 @@
+# Construction of MRI Shielded Box
+Special thanks to Russell Jackson for writing the first version of this guide, I will supplement his document with additional information as a new box is built.
+
+## Introduction
+The purpose of the shielded box is to house amplifiers cards and a logical controller for powering cardiac ablation catheter coils inside an MRI imaging suite. MRI suite safety practices require that the box must use minimal ferromagnetic materials and be kept as far away from the MRI Bore as possible. To prevent the box from interfering with the MRI image sequence, the box must be shielded and utilize non-conductive communication channels to interface to a computer controller.
+
+## Box Construction
+The shielded box is designed to hold a standard rack-mountable eurocard card-cage. Examples can be found [here](https://www.elma.com/en/products/chassis-platforms/19inch-rackmount).
+The Eurocards used in this system have the following dimensions: 16.0 cm X 10.0 cm while the backplane is 129.0 mm X 176.0 mm. For the purposes of this design, the card cage should have the following design: 
+* 03 card height 
+* 84 unit width 
+* 2 unit Depth
+* 21 Slots
+* No BP
+* No Connectors
+* 16 Card Depth 
+* E
+* no Handles
+
+The card cage should also have cooling fans included in the Eurocard rack. The physical box is constructed using 80/20 framing material (1” rectangular cross section standard). The table below lists the components used and mentions if any special modifications are made:
+|Length|Cross Section|Special Modifications|Quantity|
+|:---:|:---:|---|:---:|
+|19 7/8"|1"x1"|Ends are 1/4-20 tapped to 1-1/4"|2|
+|15"|1"x1"|Ends are 1/4-20 tapped to 1-1/4"|1|
+|15"|1"x1"|Ends are 1/4-20 tapped to 1-1/4" and a 1/4"x1" groove is cut 3" from one of the ends|2|
+|15"|2"x1"|Rectangular profile|2|
+|13"|1"x1"||2|
+|21 7/8"|1"x1"||3|
+|19 7/8"|1"x1"||3|
+|14"|1"x1"||2|
+
+The box is held together with [12 external gussets](https://www.mcmaster.com/47065T216/), [6 internal right angle brackets](https://www.mcmaster.com/5537T315/), and the necessary amount of [T-slot studs](https://www.mcmaster.com/47065T233/).
+[Rack ears](https://starcase.com/product/aluminum-rack-rail/) are used to accommodate the Eurocard cage.
+Large aluminum panels are mounted to the outside of the frame to act as a shielded surface. The back panel has cutouts for mounting the power supply units and the top/bottom panels are perforated for airflow. All panels are 1/16" 6061 solid aluminum and are mounted using 1/4"-20 T-bolts with bronze washers and nuts. All screws should be brass if possible.
+
+## Electrical
+|Switch Type|Function|Power On Order|
+|---|---|---|
+|GCX1131 (Red)|Emergency stop|N/A|
+|GCX1251-120L (Red)|Mid V|Third|
+|GCX1252-120L (Green)|High V|Second|
+|GCX1254-120L (Blue)|5V (USB)|First|
+
+All internal wiring is 105°C MTW/AWM 600V VW-1
+The wiring color code is as follows:
+|Color|Voltage|
+|Green|Ground (AC and DC)|
+|Black|AC Live|
+|||
+|||
+|||
+|||

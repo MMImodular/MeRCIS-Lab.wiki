@@ -1,4 +1,4 @@
-# Construction of MRI Shielded Box
+# Construction of an MRI Shielded Box
 Special thanks to Russell Jackson for writing the first version of this guide, I will supplement his document with additional information as a new box is built.
 
 ## Introduction
@@ -34,8 +34,9 @@ The box is held together with [12 external gussets](https://www.mcmaster.com/470
 Large aluminum panels are mounted to the outside of the frame to act as a shielded surface. The back panel has cutouts for mounting the power supply units and the top/bottom panels are perforated for airflow. All panels are 1/16" 6061 solid aluminum and are mounted using 1/4"-20 T-bolts with bronze washers and nuts. All screws should be brass if possible.
 
 ## Electrical
+For the purposes of the original unit, Mid V = 21-24V and High V = 24-27V. These voltages are subject to change in the new box so they are generalized to ensure portability.
 |Switch Type|Function|Power On Order|
-|---|---|---|
+|:---:|:---:|:---:|
 |GCX1131 (Red)|Emergency stop|N/A|
 |GCX1251-120L (Red)|Mid V|Third|
 |GCX1252-120L (Green)|High V|Second|
@@ -44,9 +45,17 @@ Large aluminum panels are mounted to the outside of the frame to act as a shield
 All internal wiring is 105°C MTW/AWM 600V VW-1
 The wiring color code is as follows:
 |Color|Voltage|
+|:---:|:---:|
 |Green|Ground (AC and DC)|
 |Black|AC Live|
-|||
-|||
-|||
-|||
+|White|AC Neutral|
+|Blue|Mid V|
+|Yellow|High V|
+
+### Additional Notes
+The following cables connect directly to the box:
+* Twisted pair ribbon cable for catheter coils
+* Black optical cable to connect Arduino to control computer
+* 5V connector for powering the camera
+* Digital I/O connector for camera logging information
+* Optical fiber cable for MRI signalling

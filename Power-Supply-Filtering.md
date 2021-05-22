@@ -28,3 +28,11 @@ The Pi filter seems very popular in power electronics as it provides a good filt
 </p>
 
 In order to achieve similar results with our power supplies which have switching frequencies in the range of 60-100kHz we will need to increase both the value of both the inductor and capacitor #2. Quick replacements in the simulator indicate that 22uH and 470uF achieve similar results at our desired frequencies. I am concerned about the usage of large electrolytic capacitors in this context so I may opt for a bank of ceramic capacitors instead.
+
+
+***
+
+# The Linear Regulator
+
+Due to the increased current demands of the proposed coil revision, the thermals associated with this filtering system have become much more concerning.
+The plan as of now is to use a 12VDC switching power supply, which will need to be regulated down to 9V or lower to ensure the primary transconductance FET doesn't burst in to flames.

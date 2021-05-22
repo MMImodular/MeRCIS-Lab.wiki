@@ -42,3 +42,12 @@ Specs as listed on datasheet:
 * Ripple & Noise: 50mV pk-pk
 * Efficiency: 74%
 * Switching Frequency: 100kHz
+
+
+***
+
+# Potential PSU swap candidates
+Recently, the team has considered altering the design of the catheter coils to utilize fewer turns with larger diameter wire. In order to get the same movement, we will need each amplifier to push closer to 1 amp. Given the current 24V PSU is only capable of ~19A, we will want to move to another PSU.
+An additional hurdle with this change is the increase in total power dissipation, especially on the FET and with shunt resistors.
+Astrodyne's [MMK320S-12](https://store.astrodynetdi.com/medical-grade-320-watt-enclosed-switching-power-supplies-mmk320mmk320s-12.html) may be suitable for the application as it can supply up to 25A. I have opted for an enclosed PSU this time around over concerns about radiated EMI from the PSUs themselves.
+The 12V supply is being considered as Jason was able to push a little over 900mA through an old card revision by lowering the PSU voltage to 9V. If additional power regulation and filtering is utilized, the 12V can be dropped down closer to 9V while simultaneously removing lots of noise.

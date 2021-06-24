@@ -20,17 +20,18 @@ The Eurocards used in this system have the following dimensions: 16.0 cm X 10.0 
 The card cage should also have cooling fans included in the Eurocard rack. The physical box is constructed using 80/20 framing material (1” rectangular cross section standard). The table below lists the components used and mentions if any special modifications are made:
 |Length|Cross Section|Special Modifications|Quantity|
 |:---:|:---:|---|:---:|
-|19 7/8"|1"x1"|Ends are 1/4-20 tapped to 1-1/4"|2|
-|15"|1"x1"|Ends are 1/4-20 tapped to 1-1/4"|1|
-|15"|1"x1"|Ends are 1/4-20 tapped to 1-1/4" and a 1/4"x1" groove is cut 3" from one of the ends|2|
-|15"|2"x1"|Rectangular profile|2|
-|13"|1"x1"||2|
 |21 7/8"|1"x1"||3|
-|19 7/8"|1"x1"||3|
+|19 7/8"|1"x1"|Two sections must be 1/4-20 tapped to 1-1/4"|3|
+|15"|1"x1"|Ends are 1/4-20 tapped to 1-1/4" and one section needs a 1/4"x1" groove cut 3" from one of the ends|4|
+|15"|2"x1"|Rectangular profile|2|
 |14"|1"x1"||2|
+|13"|1"x1"||2|
 
-The box is held together with [12 external gussets](https://www.mcmaster.com/47065T216/), [6 internal right angle brackets](https://www.mcmaster.com/5537T315/), and the necessary amount of [T-slot studs](https://www.mcmaster.com/47065T233/).
+The box is held together with [12 external gussets](https://www.mcmaster.com/47065T216/), [6 internal right angle brackets](https://www.mcmaster.com/5537T315/), and 72 [T-slot studs](https://www.mcmaster.com/47065T233/) with an equal number of [brass nuts](https://www.mcmaster.com/92676A029/) and [washers](https://www.mcmaster.com/92916a365/).
 [Rack ears](https://starcase.com/product/aluminum-rack-rail/) are used to accommodate the Eurocard cage.
+
+The door is constructed of two 15" and two 19 7/8" 1x1 sections, held together with four [outside corner end brackets](https://www.mcmaster.com/47065T242/). The door is held to the rest of the box with two [rail-to-rail bi-fold hinges](https://www.mcmaster.com/47065T161/).
+
 Large aluminum panels are mounted to the outside of the frame to act as a shielded surface. The back panel has cutouts for mounting the power supply units and the top/bottom panels are perforated for airflow. All panels are 1/16" 6061 solid aluminum and are mounted using 1/4"-20 T-bolts with bronze washers and nuts. All screws should be brass if possible.
 
 ## Electrical
